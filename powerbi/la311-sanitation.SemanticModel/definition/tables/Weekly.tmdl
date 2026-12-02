@@ -1,0 +1,68 @@
+table Weekly
+	lineageTag: a0531f9e-3b91-49a8-9dba-b90240c5cc76
+
+	column WeekStart
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 44338998-4a24-4d76-abe1-c32dd742e87f
+		summarizeBy: none
+		sourceColumn: WeekStart
+
+		variation Variation
+			isDefault
+			relationship: 0b2bc09a-e5db-4876-a770-376694f219a0
+			defaultHierarchy: LocalDateTable_26070afa-ab9b-4672-afcf-647db0890725.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column RequestType
+		dataType: string
+		lineageTag: dc8541f5-cf96-404c-82b6-9e0255fe9b06
+		summarizeBy: none
+		sourceColumn: RequestType
+
+		annotation SummarizationSetBy = Automatic
+
+	column Intake
+		dataType: int64
+		formatString: 0
+		lineageTag: 54f8def8-7ab6-47d1-8ee4-52bf22cb56a1
+		summarizeBy: sum
+		sourceColumn: Intake
+
+		annotation SummarizationSetBy = Automatic
+
+	column Closed
+		dataType: int64
+		formatString: 0
+		lineageTag: 71cfbc18-6df1-461a-a19f-ff0bf69a6c93
+		summarizeBy: sum
+		sourceColumn: Closed
+
+		annotation SummarizationSetBy = Automatic
+
+	column OpenBacklog
+		dataType: int64
+		formatString: 0
+		lineageTag: b55e63aa-3664-401a-a95b-edba4badc319
+		summarizeBy: sum
+		sourceColumn: OpenBacklog
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Weekly = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("D:\profile\da\la311-sanitation\powerbi\la311_weekly_backlog_2024.csv"),[Delimiter=",", Columns=5, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"WeekStart", type date}, {"RequestType", type text}, {"Intake", Int64.Type}, {"Closed", Int64.Type}, {"OpenBacklog", Int64.Type}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

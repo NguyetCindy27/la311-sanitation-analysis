@@ -6,6 +6,10 @@
 Downloaded from the Hack for LA mirror: https://huggingface.co/datasets/311-data/2024 (`2024.parquet`, GPL-3.0).
 The official portal (data.lacity.org) was not reachable from Vietnam (HTTP 403), so the mirror was used.
 
+**Dashboard.** A 3-page Power BI report built on the same data: [PDF export](powerbi/la311-sanitation.pdf) · [how it is built](#power-bi-dashboard).
+
+![Power BI overview page](powerbi/dashboard/1_overview.png)
+
 **Scope.** LASAN waste-collection request types: Bulky Items, Illegal Dumping Pickup, Metal/Household Appliances, Electronic Waste — 947,425 requests. Deep dive on **Illegal Dumping Pickup** (114,263 requests), the complaint-driven type; the other three are scheduled pickups used as a benchmark.
 
 ## Files
@@ -16,6 +20,33 @@ The official portal (data.lacity.org) was not reachable from Vietnam (HTTP 403),
 | `results/` | One CSV per query — every number in `findings.md` comes from these |
 | `charts/` | Weekly intake vs. closures + backlog; unresolved share by council district; weekday pattern |
 | `findings.md` | Insights, recommendations and caveats |
+| `powerbi/` | Power BI project (`.pbip`: report in PBIR JSON, model in TMDL), data-prep script, PDF export and page images |
+
+## Power BI dashboard
+
+| Page | Message | What is on it |
+|---|---|---|
+| Overview | Illegal dumping is the request type that gets stuck | Request-type slicer, 4 KPI cards (requests, % unresolved, median days to close, % closed within 3 days), weekly open backlog, % unresolved by type |
+| Districts | District 3 leaves 12.4% of dumping reports unresolved | % unresolved by council district and a detail table, filtered to Illegal Dumping Pickup |
+| Operations | Weekend dumping lands on Monday; phone reports wait longer | Requests by weekday, weekly intake vs closed, share and median days to close for the 3 main channels |
+
+![Districts page](powerbi/dashboard/2_districts.png)
+![Operations page](powerbi/dashboard/3_operations.png)
+
+**Model.** Two tables loaded from CSV: `Requests` (one row per request) and `Weekly` (intake, closures and open backlog per week and request type, pre-computed in SQL because a running backlog is awkward in DAX). Eleven DAX measures live in a `_Measures` table, for example:
+
+```DAX
+% Unresolved = DIVIDE ( [Unresolved], [Total Requests] )
+Median Days to Close = CALCULATE ( MEDIAN ( Requests[DaysToClose] ), Requests[Status] = "Closed" )
+% of Requests = DIVIDE ( [Total Requests], CALCULATE ( [Total Requests], REMOVEFILTERS ( Requests[Channel] ) ) )
+```
+
+**Check.** With Illegal Dumping Pickup selected, the cards show 114,263 requests, 5.5% unresolved and 2.24 median days, the same as the SQL results.
+
+**Open it yourself.**
+1. Run `cd powerbi && python make_powerbi_data.py ../2024.parquet` (needs `duckdb`). This writes `la311_requests_2024.csv` (94 MB, not committed) and `la311_weekly_backlog_2024.csv`.
+2. Open `powerbi/la311-sanitation.pbip` in Power BI Desktop.
+3. In Power Query, point both CSV sources to your folder; they currently use an absolute Windows path.
 
 ## Reproduce
 ```bash

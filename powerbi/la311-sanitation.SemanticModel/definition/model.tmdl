@@ -1,0 +1,25 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["Requests","Weekly","_Measures"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Requests
+ref table DateTableTemplate_8d4a3ae1-4e7a-43f4-89bc-90e3e46c60e9
+ref table LocalDateTable_cd750227-6191-4037-b707-ba032ee1a27a
+ref table LocalDateTable_f97af912-d717-4614-ad06-c858a6a7d806
+ref table Weekly
+ref table LocalDateTable_26070afa-ab9b-4672-afcf-647db0890725
+ref table _Measures
+
+ref cultureInfo en-US
+

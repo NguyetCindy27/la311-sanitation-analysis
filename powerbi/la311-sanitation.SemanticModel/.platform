@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "la311-sanitation"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "6002bbb7-4752-4f37-a1cf-79a3a127c3a1"
+  }
+}

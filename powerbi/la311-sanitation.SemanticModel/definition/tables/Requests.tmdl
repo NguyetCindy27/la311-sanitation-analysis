@@ -1,0 +1,172 @@
+table Requests
+	lineageTag: 0be051d8-615a-48e8-bc79-e789c209d51f
+
+	column RequestID
+		dataType: string
+		isHidden
+		lineageTag: 4d2f3616-75ae-45a0-90f9-bb262a1792a5
+		summarizeBy: none
+		sourceColumn: RequestID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column RequestType
+		dataType: string
+		lineageTag: 693a6ced-785b-4122-acd2-0d925505e4c2
+		summarizeBy: none
+		sourceColumn: RequestType
+
+		annotation SummarizationSetBy = Automatic
+
+	column Status
+		dataType: string
+		lineageTag: d629dd4e-16f1-4105-a8a8-d54c299706c3
+		summarizeBy: none
+		sourceColumn: Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column Channel
+		dataType: string
+		lineageTag: 132230c7-c229-4623-9b84-60a86eb9bc31
+		summarizeBy: none
+		sourceColumn: Channel
+
+		annotation SummarizationSetBy = Automatic
+
+	column CouncilDistrict
+		dataType: string
+		lineageTag: a48272f8-a60e-4a0e-a979-98fc3861c8dc
+		summarizeBy: none
+		sourceColumn: CouncilDistrict
+		sortByColumn: DistrictNum
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column DistrictNum
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 16878d3b-ad8e-4ccc-9aad-071b3e176016
+		summarizeBy: sum
+		sourceColumn: DistrictNum
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column CreatedDate
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 57960262-3120-4b0e-ad8a-b9d90f5ca66e
+		summarizeBy: none
+		sourceColumn: CreatedDate
+
+		variation Variation
+			isDefault
+			relationship: 76288246-ce13-4160-867c-4b7d52bf13ed
+			defaultHierarchy: LocalDateTable_cd750227-6191-4037-b707-ba032ee1a27a.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column ClosedDate
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: b1b4ecce-1293-47a1-b0de-c4a4374dd383
+		summarizeBy: none
+		sourceColumn: ClosedDate
+
+		variation Variation
+			isDefault
+			relationship: 06e01201-cce2-4ef6-a541-76452441bc04
+			defaultHierarchy: LocalDateTable_f97af912-d717-4614-ad06-c858a6a7d806.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column DaysToClose
+		dataType: double
+		lineageTag: b4316d53-787c-43b4-b79d-0fa6c32c4bf4
+		summarizeBy: sum
+		sourceColumn: DaysToClose
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column IsUnresolved
+		dataType: int64
+		formatString: 0
+		lineageTag: 30c0d607-f586-47bc-9e80-02a28a36acbe
+		summarizeBy: sum
+		sourceColumn: IsUnresolved
+
+		annotation SummarizationSetBy = Automatic
+
+	column WeekdayNum
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: c15e606b-7386-4fa2-bddf-30d59fd35b4f
+		summarizeBy: sum
+		sourceColumn: WeekdayNum
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Weekday
+		dataType: string
+		lineageTag: 66071b0c-6043-44e5-b191-2bc82af66fab
+		summarizeBy: none
+		sourceColumn: Weekday
+		sortByColumn: WeekdayNum
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column MonthNum
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d4e99c13-5eff-4e72-b3c8-e169643a807f
+		summarizeBy: sum
+		sourceColumn: MonthNum
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month
+		dataType: string
+		lineageTag: 328dbbce-c31d-4d71-bbad-365cc451b8bc
+		summarizeBy: none
+		sourceColumn: Month
+		sortByColumn: MonthNum
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Requests = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("D:\profile\da\la311-sanitation\powerbi\la311_requests_2024.csv"),[Delimiter=",", Columns=14, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"RequestID", type text}, {"RequestType", type text}, {"Status", type text}, {"Channel", type text}, {"CouncilDistrict", type text}, {"DistrictNum", Int64.Type}, {"CreatedDate", type date}, {"ClosedDate", type date}, {"DaysToClose", type number}, {"IsUnresolved", Int64.Type}, {"WeekdayNum", Int64.Type}, {"Weekday", type text}, {"MonthNum", Int64.Type}, {"Month", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

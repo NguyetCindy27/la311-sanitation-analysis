@@ -1,0 +1,15 @@
+relationship 76288246-ce13-4160-867c-4b7d52bf13ed
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Requests.CreatedDate
+	toColumn: LocalDateTable_cd750227-6191-4037-b707-ba032ee1a27a.Date
+
+relationship 06e01201-cce2-4ef6-a541-76452441bc04
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Requests.ClosedDate
+	toColumn: LocalDateTable_f97af912-d717-4614-ad06-c858a6a7d806.Date
+
+relationship 0b2bc09a-e5db-4876-a770-376694f219a0
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Weekly.WeekStart
+	toColumn: LocalDateTable_26070afa-ab9b-4672-afcf-647db0890725.Date
+

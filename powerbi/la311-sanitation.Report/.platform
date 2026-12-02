@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "la311-sanitation"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "8dfa9d65-238a-4a8c-b15f-534114633ee2"
+  }
+}

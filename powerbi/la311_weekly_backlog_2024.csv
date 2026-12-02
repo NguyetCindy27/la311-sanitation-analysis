@@ -1,0 +1,209 @@
+WeekStart,RequestType,Intake,Closed,OpenBacklog
+2024-01-01,Bulky Items,15593,8522,7071
+2024-01-01,Electronic Waste,866,513,353
+2024-01-01,Illegal Dumping Pickup,1751,850,901
+2024-01-01,Metal/Household Appliances,1977,1158,819
+2024-01-08,Bulky Items,14534,14267,7338
+2024-01-08,Electronic Waste,861,794,420
+2024-01-08,Illegal Dumping Pickup,2050,1638,1313
+2024-01-08,Metal/Household Appliances,2083,1889,1013
+2024-01-15,Bulky Items,12858,13529,6667
+2024-01-15,Electronic Waste,725,768,377
+2024-01-15,Illegal Dumping Pickup,2153,1981,1485
+2024-01-15,Metal/Household Appliances,1965,1957,1021
+2024-01-22,Bulky Items,11354,11423,6598
+2024-01-22,Electronic Waste,684,705,356
+2024-01-22,Illegal Dumping Pickup,1755,1649,1591
+2024-01-22,Metal/Household Appliances,1953,1927,1047
+2024-01-29,Bulky Items,11921,12376,6143
+2024-01-29,Electronic Waste,712,757,311
+2024-01-29,Illegal Dumping Pickup,1902,1680,1813
+2024-01-29,Metal/Household Appliances,1985,2216,816
+2024-02-05,Bulky Items,9242,9582,5803
+2024-02-05,Electronic Waste,536,553,294
+2024-02-05,Illegal Dumping Pickup,1735,1939,1609
+2024-02-05,Metal/Household Appliances,1585,1509,892
+2024-02-12,Bulky Items,11174,10829,6148
+2024-02-12,Electronic Waste,703,661,336
+2024-02-12,Illegal Dumping Pickup,1869,1628,1850
+2024-02-12,Metal/Household Appliances,1968,1926,934
+2024-02-19,Bulky Items,10321,9668,6801
+2024-02-19,Electronic Waste,579,609,306
+2024-02-19,Illegal Dumping Pickup,1604,1540,1914
+2024-02-19,Metal/Household Appliances,1827,1683,1078
+2024-02-26,Bulky Items,13055,13186,6670
+2024-02-26,Electronic Waste,783,699,390
+2024-02-26,Illegal Dumping Pickup,1858,1937,1835
+2024-02-26,Metal/Household Appliances,2298,2298,1078
+2024-03-04,Bulky Items,12941,13079,6532
+2024-03-04,Electronic Waste,784,817,357
+2024-03-04,Illegal Dumping Pickup,2459,2256,2038
+2024-03-04,Metal/Household Appliances,2022,2065,1035
+2024-03-11,Bulky Items,12762,12701,6593
+2024-03-11,Electronic Waste,745,752,350
+2024-03-11,Illegal Dumping Pickup,2087,2072,2053
+2024-03-11,Metal/Household Appliances,2346,2278,1103
+2024-03-18,Bulky Items,12316,12302,6607
+2024-03-18,Electronic Waste,776,779,347
+2024-03-18,Illegal Dumping Pickup,1995,1999,2049
+2024-03-18,Metal/Household Appliances,2320,2375,1048
+2024-03-25,Bulky Items,12100,12324,6383
+2024-03-25,Electronic Waste,725,770,302
+2024-03-25,Illegal Dumping Pickup,1686,1704,2031
+2024-03-25,Metal/Household Appliances,2200,2295,953
+2024-04-01,Bulky Items,12708,11820,7271
+2024-04-01,Electronic Waste,728,715,315
+2024-04-01,Illegal Dumping Pickup,1949,1555,2425
+2024-04-01,Metal/Household Appliances,2290,2135,1108
+2024-04-08,Bulky Items,12153,12693,6731
+2024-04-08,Electronic Waste,675,654,336
+2024-04-08,Illegal Dumping Pickup,2249,2324,2350
+2024-04-08,Metal/Household Appliances,2125,2200,1033
+2024-04-15,Bulky Items,11913,11421,7223
+2024-04-15,Electronic Waste,735,709,362
+2024-04-15,Illegal Dumping Pickup,1953,1757,2546
+2024-04-15,Metal/Household Appliances,2222,2134,1121
+2024-04-22,Bulky Items,12554,12221,7556
+2024-04-22,Electronic Waste,712,737,337
+2024-04-22,Illegal Dumping Pickup,1943,1828,2661
+2024-04-22,Metal/Household Appliances,2343,2310,1154
+2024-04-29,Bulky Items,13002,13264,7294
+2024-04-29,Electronic Waste,778,790,325
+2024-04-29,Illegal Dumping Pickup,1927,1862,2726
+2024-04-29,Metal/Household Appliances,2469,2440,1183
+2024-05-06,Bulky Items,12641,11423,8512
+2024-05-06,Electronic Waste,746,649,422
+2024-05-06,Illegal Dumping Pickup,2447,2273,2900
+2024-05-06,Metal/Household Appliances,2247,2387,1043
+2024-05-13,Bulky Items,12300,11937,8875
+2024-05-13,Electronic Waste,734,705,451
+2024-05-13,Illegal Dumping Pickup,1994,1756,3138
+2024-05-13,Metal/Household Appliances,2265,2202,1106
+2024-05-20,Bulky Items,12208,12446,8637
+2024-05-20,Electronic Waste,747,767,431
+2024-05-20,Illegal Dumping Pickup,1884,2025,2997
+2024-05-20,Metal/Household Appliances,2413,2379,1140
+2024-05-27,Bulky Items,13775,11867,10545
+2024-05-27,Electronic Waste,812,730,513
+2024-05-27,Illegal Dumping Pickup,1956,1677,3276
+2024-05-27,Metal/Household Appliances,2485,2239,1386
+2024-06-03,Bulky Items,12522,7871,15196
+2024-06-03,Electronic Waste,738,475,776
+2024-06-03,Illegal Dumping Pickup,1949,1080,4145
+2024-06-03,Metal/Household Appliances,2500,1803,2083
+2024-06-10,Bulky Items,13060,13399,14857
+2024-06-10,Electronic Waste,786,773,789
+2024-06-10,Illegal Dumping Pickup,1969,1986,4128
+2024-06-10,Metal/Household Appliances,2577,2584,2076
+2024-06-17,Bulky Items,13722,13168,15411
+2024-06-17,Electronic Waste,799,822,766
+2024-06-17,Illegal Dumping Pickup,1974,1744,4358
+2024-06-17,Metal/Household Appliances,2682,2619,2139
+2024-06-24,Bulky Items,14596,14303,15704
+2024-06-24,Electronic Waste,821,811,776
+2024-06-24,Illegal Dumping Pickup,1969,1979,4348
+2024-06-24,Metal/Household Appliances,2778,2673,2244
+2024-07-01,Bulky Items,13338,14030,15012
+2024-07-01,Electronic Waste,719,760,735
+2024-07-01,Illegal Dumping Pickup,2115,1925,4538
+2024-07-01,Metal/Household Appliances,2483,2692,2035
+2024-07-08,Bulky Items,14656,13774,15894
+2024-07-08,Electronic Waste,797,769,763
+2024-07-08,Illegal Dumping Pickup,2543,2274,4807
+2024-07-08,Metal/Household Appliances,2825,2686,2174
+2024-07-15,Bulky Items,14491,14450,15935
+2024-07-15,Electronic Waste,851,818,796
+2024-07-15,Illegal Dumping Pickup,2386,2275,4918
+2024-07-15,Metal/Household Appliances,2789,2805,2158
+2024-07-22,Bulky Items,14410,14019,16326
+2024-07-22,Electronic Waste,809,839,766
+2024-07-22,Illegal Dumping Pickup,2366,2189,5095
+2024-07-22,Metal/Household Appliances,2817,2733,2242
+2024-07-29,Bulky Items,15377,14856,16847
+2024-07-29,Electronic Waste,823,818,771
+2024-07-29,Illegal Dumping Pickup,2463,2180,5378
+2024-07-29,Metal/Household Appliances,2837,2877,2202
+2024-08-05,Bulky Items,14338,14643,16542
+2024-08-05,Electronic Waste,758,750,779
+2024-08-05,Illegal Dumping Pickup,2389,2370,5397
+2024-08-05,Metal/Household Appliances,2550,2582,2170
+2024-08-12,Bulky Items,13971,14113,16400
+2024-08-12,Electronic Waste,740,731,788
+2024-08-12,Illegal Dumping Pickup,2347,2196,5548
+2024-08-12,Metal/Household Appliances,2561,2586,2145
+2024-08-19,Bulky Items,13742,13818,16324
+2024-08-19,Electronic Waste,750,760,778
+2024-08-19,Illegal Dumping Pickup,2419,2447,5520
+2024-08-19,Metal/Household Appliances,2464,2511,2098
+2024-08-26,Bulky Items,14026,13975,16375
+2024-08-26,Electronic Waste,774,791,761
+2024-08-26,Illegal Dumping Pickup,2385,2284,5621
+2024-08-26,Metal/Household Appliances,2474,2482,2090
+2024-09-02,Bulky Items,14101,15029,15447
+2024-09-02,Electronic Waste,772,831,702
+2024-09-02,Illegal Dumping Pickup,2587,2474,5734
+2024-09-02,Metal/Household Appliances,2511,2700,1901
+2024-09-09,Bulky Items,13530,12065,16912
+2024-09-09,Electronic Waste,731,644,789
+2024-09-09,Illegal Dumping Pickup,2552,2254,6032
+2024-09-09,Metal/Household Appliances,2422,2179,2144
+2024-09-16,Bulky Items,13428,13770,16570
+2024-09-16,Electronic Waste,728,739,778
+2024-09-16,Illegal Dumping Pickup,2567,2381,6218
+2024-09-16,Metal/Household Appliances,2478,2539,2083
+2024-09-23,Bulky Items,13684,13197,17057
+2024-09-23,Electronic Waste,772,768,782
+2024-09-23,Illegal Dumping Pickup,2492,2392,6318
+2024-09-23,Metal/Household Appliances,2243,2316,2010
+2024-09-30,Bulky Items,13428,13606,16879
+2024-09-30,Electronic Waste,800,831,751
+2024-09-30,Illegal Dumping Pickup,2702,2416,6604
+2024-09-30,Metal/Household Appliances,2292,2347,1955
+2024-10-07,Bulky Items,12611,12795,16695
+2024-10-07,Electronic Waste,756,711,796
+2024-10-07,Illegal Dumping Pickup,2365,2437,6532
+2024-10-07,Metal/Household Appliances,2195,2166,1984
+2024-10-14,Bulky Items,12561,12492,16764
+2024-10-14,Electronic Waste,747,770,773
+2024-10-14,Illegal Dumping Pickup,2393,2187,6738
+2024-10-14,Metal/Household Appliances,2176,2227,1933
+2024-10-21,Bulky Items,12207,12304,16667
+2024-10-21,Electronic Waste,778,739,812
+2024-10-21,Illegal Dumping Pickup,2427,2379,6786
+2024-10-21,Metal/Household Appliances,2144,2168,1909
+2024-10-28,Bulky Items,12141,12136,16672
+2024-10-28,Electronic Waste,725,775,762
+2024-10-28,Illegal Dumping Pickup,2251,2270,6767
+2024-10-28,Metal/Household Appliances,2080,2018,1971
+2024-11-04,Bulky Items,11715,11875,16512
+2024-11-04,Electronic Waste,711,694,779
+2024-11-04,Illegal Dumping Pickup,2257,2168,6856
+2024-11-04,Metal/Household Appliances,2001,2082,1890
+2024-11-11,Bulky Items,12058,11423,17147
+2024-11-11,Electronic Waste,717,713,783
+2024-11-11,Illegal Dumping Pickup,2292,2020,7128
+2024-11-11,Metal/Household Appliances,2037,2000,1927
+2024-11-18,Bulky Items,12639,12658,17128
+2024-11-18,Electronic Waste,873,815,841
+2024-11-18,Illegal Dumping Pickup,2408,2433,7103
+2024-11-18,Metal/Household Appliances,2209,2150,1986
+2024-11-25,Bulky Items,10752,11164,16716
+2024-11-25,Electronic Waste,716,771,786
+2024-11-25,Illegal Dumping Pickup,1975,1921,7157
+2024-11-25,Metal/Household Appliances,1773,1944,1815
+2024-12-02,Bulky Items,14181,12593,18304
+2024-12-02,Electronic Waste,939,838,887
+2024-12-02,Illegal Dumping Pickup,2591,2265,7483
+2024-12-02,Metal/Household Appliances,2316,2026,2105
+2024-12-09,Bulky Items,12589,13409,17484
+2024-12-09,Electronic Waste,782,888,781
+2024-12-09,Illegal Dumping Pickup,2483,2318,7648
+2024-12-09,Metal/Household Appliances,2102,2240,1967
+2024-12-16,Bulky Items,13073,12915,17642
+2024-12-16,Electronic Waste,873,861,793
+2024-12-16,Illegal Dumping Pickup,2713,2438,7923
+2024-12-16,Metal/Household Appliances,2192,2193,1966
+2024-12-23,Bulky Items,8961,10294,16309
+2024-12-23,Electronic Waste,542,631,704
+2024-12-23,Illegal Dumping Pickup,1793,2129,7587
+2024-12-23,Metal/Household Appliances,1417,1662,1721
