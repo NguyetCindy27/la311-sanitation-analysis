@@ -1,3 +1,6 @@
 *.parquet
 __pycache__/
 powerbi/la311_requests_2024.csv
+
+# Power BI visual generator kept on the local machine only
+powerbi/build_visuals.py
