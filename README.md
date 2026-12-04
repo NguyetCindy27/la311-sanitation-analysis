@@ -1,6 +1,8 @@
 # LA 311 Sanitation Requests 2024 — Illegal Dumping Service Analysis
 
-**Question.** How well did Los Angeles Sanitation (LASAN) keep up with residents' illegal-dumping reports in 2024 — how much came in each week, how much got closed, what stayed open, and where/when the service falls behind?
+**Question.** Where does the backlog of waste-collection requests in Los Angeles build up, and what should the city tackle first?
+
+**Answer.** The backlog is not a speed problem. Requests that are closed take a median of **2.24 days**, but illegal-dumping reports that enter *Pending* tend to stay there: **83.9%** of the illegal-dumping requests still open in July 2025 are in *Pending*, and the open backlog grew from **901 to 7,587** over 2024. It is concentrated in one council district (**12.4%** unresolved vs **2.6%** in the best one). The first step is a weekly review of *Pending* requests older than 14 days, starting with District 3; full findings and caveats are in [findings.md](findings.md).
 
 **Data.** MyLA311 Service Request Data 2024 (City of Los Angeles open data), 1,442,297 requests created 1 Jan – 31 Dec 2024, status as of 18 Jul 2025.
 Downloaded from the Hack for LA mirror: https://huggingface.co/datasets/311-data/2024 (`2024.parquet`, GPL-3.0).
